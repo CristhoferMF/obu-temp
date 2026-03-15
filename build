@@ -1,0 +1,38 @@
+#!/bin/bash
+
+if ! docker image inspect laravel-node-22-builder >/dev/null 2>&1; then
+  docker build -t laravel-node-22-builder -<<EOF
+FROM php:8.2-cli
+RUN apt-get update && apt-get install -y \
+    curl git unzip libicu-dev libonig-dev libzip-dev zlib1g-dev \
+    && docker-php-ext-install intl mbstring zip \
+    && curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
+    && apt-get install -y nodejs \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+EOF
+fi
+
+get_env_var() {
+  local var_name=$1
+  local value
+  value=$(grep -E "^${var_name}=" .env | head -n1 | cut -d '=' -f2-)
+  # Quitar comillas dobles o simples al inicio y fin
+  value="${value%\"}"
+  value="${value#\"}"
+  value="${value%\'}"
+  value="${value#\'}"
+  echo "$value"
+}
+APP_NAME=$(get_env_var "APP_NAME")
+SERVER_ALIAS=$(get_env_var "SERVER_ALIAS")
+VITE_APP_NAME="$APP_NAME"
+VITE_SERVER_ALIAS="$SERVER_ALIAS"
+docker run --rm \
+  -e APP_NAME="$APP_NAME" \
+  -e SERVER_ALIAS="$SERVER_ALIAS" \
+  -e VITE_APP_NAME="$VITE_APP_NAME" \
+  -e VITE_SERVER_ALIAS="$VITE_SERVER_ALIAS" \
+  -v $(pwd):/app -w /app \
+  laravel-node-22-builder \
+  bash -c "npm install && npm run build && chown -R $(id -u):$(id -g) /app"

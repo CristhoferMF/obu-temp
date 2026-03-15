@@ -1,0 +1,30 @@
+[
+    {
+        "value": "01",
+        "label": "PARTICULAR LAICO"
+    },
+    {
+        "value": "02",
+        "label": "PARTICULAR RELIGIOSO"
+    },
+    {
+        "value": "03",
+        "label": "ESTATAL"
+    },
+    {
+        "value": "04",
+        "label": "MILITAR"
+    },
+    {
+        "value": "05",
+        "label": "PARROQUIAL"
+    },
+    {
+        "value": "06",
+        "label": "NO ESCOLARIZADO"
+    },
+    {
+        "value": "07",
+        "label": "UNIVERSIDAD"
+    }
+]

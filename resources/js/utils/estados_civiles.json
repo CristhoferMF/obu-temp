@@ -1,0 +1,26 @@
+[
+    {
+        "value": "01",
+        "label": "SOLTERO"
+    },
+    {
+        "value": "02",
+        "label": "CONVIVIENTE"
+    },
+    {
+        "value": "03",
+        "label": "CASADO"
+    },
+    {
+        "value": "04",
+        "label": "SEPARADO"
+    },
+    {
+        "value": "05",
+        "label": "DIVORCIADO"
+    },
+    {
+        "value": "06",
+        "label": "VIUDO"
+    }
+]

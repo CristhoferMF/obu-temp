@@ -1,0 +1,54 @@
+[
+    {
+        "value": "01",
+        "label": "PADRE"
+    },
+    {
+        "value": "02",
+        "label": "MADRE"
+    },
+    {
+        "value": "03",
+        "label": "HERMANO(A)"
+    },
+    {
+        "value": "04",
+        "label": "TIO(A)"
+    },
+    {
+        "value": "05",
+        "label": "ABUELO(A)"
+    },
+    {
+        "value": "06",
+        "label": "PRIMO(A)"
+    },
+    {
+        "value": "07",
+        "label": "CONYUGE"
+    },
+    {
+        "value": "08",
+        "label": "PADRASTO"
+    },
+    {
+        "value": "09",
+        "label": "MADRASTA"
+    },
+    {
+        "value": "10",
+        "label": "HIJO(A)"
+    },
+    {
+        "value": "11",
+        "label": "SOBRINO(A)"
+    },
+    {
+        "value": "12",
+        "label": "CUÑADO (A)"
+    },
+    {
+        "value": "99",
+        "label": "OTRO"
+    }
+]

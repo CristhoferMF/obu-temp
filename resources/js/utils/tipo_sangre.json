@@ -1,0 +1,10 @@
+[
+    { "value": "01", "label": "A+" },
+    { "value": "02", "label": "A-" },
+    { "value": "03", "label": "B+" },
+    { "value": "04", "label": "B-" },
+    { "value": "05", "label": "AB+" },
+    { "value": "06", "label": "AB-" },
+    { "value": "07", "label": "O+" },
+    { "value": "09", "label": "O-" }
+]

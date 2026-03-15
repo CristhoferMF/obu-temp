@@ -1,0 +1,7 @@
+[
+    { "value": "01", "label": "ESSALUD" },
+    { "value": "02", "label": "SEGURO INTEGRAL DE SALUD - SIS" },
+    { "value": "03", "label": "SEGURO PRIVADO" },
+    { "value": "04", "label": "FF. AA. Y PNP" },
+    { "value": "99", "label": "NINGUNO" }
+]
